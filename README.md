@@ -68,3 +68,4 @@ streamlit run app.py
 ---
 
 > Muallif: Car Price Dashboard | Streamlit + Scikit-learn
+# car-price-dashboard
